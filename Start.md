@@ -1,0 +1,1 @@
+![Screenshot](https://raw.githubusercontent.com/spaceuniverse/QLSD/master/img/QLSD.png)
