@@ -1,1 +1,1 @@
-Welcome to the QLSD wiki!
+![Screenshot](https://raw.githubusercontent.com/spaceuniverse/QLSD/master/img/QLSD.png)
